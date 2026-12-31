@@ -1,0 +1,6 @@
+acquisition_channel,registered_players,ngr,mean_ltv_proxy,median_ltv_proxy,deposit_limit_uptake,self_exclusion_rate,assumed_cac_eur_scenario,mean_ltv_to_assumed_cac,median_ltv_to_assumed_cac
+Paid Search,5043,3128104.52,865.78,127.838,0.333,0.017,300,2.886,0.426
+Organic,5889,3435452.38,818.937,121.2,0.334,0.016,50,16.379,2.424
+Social,2386,1344572.95,794.891,129.144,0.339,0.024,180,4.416,0.717
+Referral,1605,926869.53,791.871,125.24,0.345,0.02,80,9.898,1.566
+Affiliate,5077,2837625.31,782.127,122.268,0.319,0.024,350,2.235,0.349

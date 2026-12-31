@@ -1,0 +1,11 @@
+kpi,definition,source,cadence,owner_area
+Monthly Active Players,Distinct players with >=1 active month row in month,player_month,Monthly,Growth / engagement
+NGR proxy,"SUM(bets x game margin), proxy not accounting NGR",player_month.net_gaming_revenue_eur,Monthly,Revenue
+NGR per Active Player,NGR proxy / Monthly Active Players,Derived,Monthly,Revenue quality
+Deposit Limit Uptake,Players with deposit_limit_set=1 / registered players,players,Monthly,Responsible gaming
+Limit Hit Rate,Players with >=1 deposit_limit_hits in month / actives,player_month,Monthly,Responsible gaming
+Risk Flag Rate (>=3 flags),Players tripping >=3 Jan-Sep indicators / actives,Derived in analysis.py,Monthly (rolling 9m),Responsible gaming
+Intervention Precision,Flagged players confirmed risky / all flagged (back-test),Held-out label (synthetic only),Per rule change,Responsible gaming
+Churn Rate (Oct-Dec),Jan-Sep actives with no Oct-Dec activity / Jan-Sep actives,player_month,Quarterly,Retention
+LTV Proxy,2025 NGR + Dec-active bonus (avg monthly NGR x6 x0.70 scenario),Derived in analysis.py,Monthly,Player value
+Top 10% NGR Share,NGR of top decile of active players / total NGR,player_month,Monthly,Concentration risk
