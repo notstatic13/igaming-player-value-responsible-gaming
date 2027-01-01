@@ -99,7 +99,7 @@ Analysis nobody opens is useless, so I also made the stakeholder versions:
 
 ## Screenshots
 
-So you don't have to download everything just to see what it looks like. Excel ones are real renders of my workbook. The Power BI and Jira ones are previews I built from my own spec and backlog - I don't have a live Power BI workspace or Jira board for this, and I'm not going to pretend otherwise. Numbers are the same synthetic ones from the analysis.
+So you don't have to download everything just to see what it looks like. Excel ones are real renders of my workbook. The Power BI one is a preview I built from my own spec - I don't have a live Power BI workspace for this, and I'm not going to pretend otherwise. Numbers are the same synthetic ones from the analysis.
 
 Excel KPI dashboard:
 
@@ -113,9 +113,9 @@ Power BI dashboard preview (mock from `powerbi/dashboard_spec.md`, not a live Po
 
 ![Power BI dashboard preview](powerbi/dashboard_preview.png)
 
-Jira backlog board preview (rendered from `jira/jira_import.csv`, not a live Jira screenshot):
+Jira backlog board:
 
-![Jira backlog board preview](jira/board_preview.png)
+![Jira backlog board](jira/jira_board.png)
 
 ## Limitations, honestly
 
